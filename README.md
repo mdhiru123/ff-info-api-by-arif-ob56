@@ -54,7 +54,7 @@ ff-player-info-api-vercel/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/memevaiya2O/ff-player-info-api-vercel.git
+git clone https://github.com/mdhiru123/ff-info-api-by-arif-ob56.git
 cd ff-player-info-api-vercel
 
 # 2. Install dependencies
@@ -183,7 +183,7 @@ echo "Player: " . $data['identity']['name'];
     "likes_formatted": "2,545",
     "exp": 732079,
     "exp_formatted": "732,079",
-    "bio": "Telegram: @xviberz",
+    "bio": "Telegram: @bd_hiru_bro",
     "created_at": "2019-12-30 11:53 UTC",
     "account_age": "6 years and 11 months",
     "last_login": "45 minutes ago",
@@ -301,6 +301,6 @@ vercel --prod
 
 - **Developer**: [riad vai](https://t.me/ARIF_WEB_STUDIO)
 - **Telegram Channel / Support**: [https://t.me/ARIF_WEB_STUDIO](https://t.me/ARIF_WEB_STUDIO)
-- **Project Repository**: [ff-player-info-api-vercel](https://github.com/memevaiya2O/ff-player-info-api-vercel)
+- **Project Repository**: [ff-player-info-api-vercel](https://github.com/mdhiru123/ff-info-api-by-arif-ob56)
 
 *Disclaimer: This project is built for educational and research purposes only.*
